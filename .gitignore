@@ -1,0 +1,46 @@
+# ─── macOS ───────────────────────────────────────────────
+.DS_Store
+
+# ─── Node ────────────────────────────────────────────────
+node_modules/
+npm-debug.log
+yarn-error.log
+.yarn-integrity
+
+# ─── React Native ────────────────────────────────────────
+.metro-health-check*
+
+# ─── Android ─────────────────────────────────────────────
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/keystores/debug.keystore
+*.keystore
+!debug.keystore
+
+# ─── iOS ─────────────────────────────────────────────────
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/DerivedData/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+.xcode.env.local
+
+# ─── TypeScript ──────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Environment ─────────────────────────────────────────
+.env
+.env.local
+.env.staging
+.env.production
+# DO commit .env.example
+
+# ─── Misc ────────────────────────────────────────────────
+*.log
+.cache/
+tmp/
+coverage/
